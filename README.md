@@ -52,23 +52,49 @@ I'm a software developer passionate about building practical software solutions,
 
 <div align="center">
 
+<img src="https://img.shields.io/github/followers/biharamalith?style=for-the-badge&logo=github&label=Followers&color=2563EB&labelColor=0F172A" />
+
+<br/><br/>
+
 <!-- Profile overview + contribution wave -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biharamalith&theme=tokyonight" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biharamalith&theme=tokyonight&animation=load" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biharamalith&theme=github&animation=load" width="100%" />
+</picture>
+
+<br/><br/>
 
 <!-- Languages + productive hours -->
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=biharamalith&theme=tokyonight&exclude=HTML,CSS" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=biharamalith&theme=tokyonight&utcOffset=5.5" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=biharamalith&theme=tokyonight&exclude=HTML,CSS&animation=load" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=biharamalith&theme=github&exclude=HTML,CSS&animation=load" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=biharamalith&theme=tokyonight&utcOffset=5.5&animation=load" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=biharamalith&theme=github&utcOffset=5.5&animation=load" width="48%" />
+  </picture>
 </p>
 
 <!-- Stats + commit languages -->
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=biharamalith&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=biharamalith&theme=tokyonight&exclude=HTML,CSS" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=biharamalith&theme=tokyonight&animation=load" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=biharamalith&theme=github&animation=load" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=biharamalith&theme=tokyonight&exclude=HTML,CSS&animation=load" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=biharamalith&theme=github&exclude=HTML,CSS&animation=load" width="48%" />
+  </picture>
 </p>
 
+<br/>
+
 <!-- Streak -->
-<img src="https://streak-stats.demolab.com?user=biharamalith&theme=tokyonight&hide_border=true" width="60%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=biharamalith&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=biharamalith&theme=default&hide_border=true" width="60%" />
+</picture>
 
 </div>
 
