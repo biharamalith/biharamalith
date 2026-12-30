@@ -1,10 +1,4 @@
 
-<!-- PROFILE BANNER -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Bihara%20Malith&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Mobile%20%26%20AI&descAlignY=55&descSize=18" width="100%" />
-
-</div>
 
 <!-- INTRODUCTION -->
 <h2>👋 Hi, I'm Bihara Malith</h2>
@@ -17,7 +11,7 @@ I'm a software developer passionate about building practical software solutions,
 - 🤖 Exploring AI Engineering, RAG systems and Multi-Agent Architectures.
 - 🐍 Learning Python and FastAPI for AI-powered backend development.
 - ☁️ Interested in Cloud Computing, DevOps and scalable systems.
-- 🚀 Co-founder at Kynetix Labs.
+
 
 ---
 
@@ -102,3 +96,23 @@ I'm a software developer passionate about building practical software solutions,
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=100&section=footer" width="100%" />
 
 </div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <!-- Full-width Contribution Wave & Profile Details -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biharamalith&theme=tokyonight" width="100%" />
+
+  <!-- 2x2 Grid: Top Languages, Hourly Commits, Stats, Most Commit Language -->
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=biharamalith&theme=tokyonight" width="49%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=biharamalith&theme=tokyonight&utcOffset=5.5" width="49%" />
+  </p>
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=biharamalith&theme=tokyonight" width="49%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=biharamalith&theme=tokyonight" width="49%" />
+  </p>
+
+</div>
+
